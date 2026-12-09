@@ -154,24 +154,6 @@
       "filterable": 0
     },
     {
-      "key": "maoyanapi",
-      "name": "猫眼资源",
-      "type": 1,
-      "api": "https://api.maoyanapi.top/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "iqiyizyapi",
-      "name": "🎬-爱奇艺资源",
-      "type": 1,
-      "api": "https://iqiyizyapi.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
       "key": "ukuapi88",
       "name": "优酷资源",
       "type": 1,
