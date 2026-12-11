@@ -190,10 +190,10 @@
       "filterable": 0
     },
     {
-      "key": "lovedan",
-      "name": "艾旦资源",
+      "key": "maoyanapi",
+      "name": "猫眼资源",
       "type": 1,
-      "api": "https://www.lovedan.net/api.php/provide/vod",
+      "api": "https://api.maoyanapi.top/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
@@ -208,15 +208,6 @@
       "filterable": 0
     },
     {
-      "key": "maoyanapi",
-      "name": "猫眼资源",
-      "type": 1,
-      "api": "https://api.maoyanapi.top/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
       "key": "lziapi",
       "name": "聚合影视接口资源",
       "type": 1,
@@ -226,10 +217,10 @@
       "filterable": 0
     },
     {
-      "key": "iqiyizyapi",
-      "name": "🎬-爱奇艺资源",
+      "key": "juliang",
+      "name": "巨量 • 影视",
       "type": 1,
-      "api": "https://iqiyizyapi.com/api.php/provide/vod",
+      "api": "https://api.juliang.live/api/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
