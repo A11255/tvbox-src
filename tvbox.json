@@ -37,15 +37,6 @@
       "filterable": 0
     },
     {
-      "key": "ikunzyapi",
-      "name": "ikun资源",
-      "type": 1,
-      "api": "https://ikunzyapi.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
       "key": "jingpinx",
       "name": "精品资源",
       "type": 1,
@@ -82,15 +73,6 @@
       "filterable": 0
     },
     {
-      "key": "dzzyapi",
-      "name": "大众影视",
-      "type": 1,
-      "api": "https://cdn.dzzyapi.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
       "key": "xiguazy",
       "name": "西瓜资源",
       "type": 1,
@@ -122,6 +104,15 @@
       "name": "[213ms 我的] 暴风资源2",
       "type": 1,
       "api": "http://bf.xoxowin86cisyap.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "bfzy2",
+      "name": "[1447ms xn--6orr",
+      "type": 1,
+      "api": "https://bfzy2.tv/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
@@ -190,10 +181,19 @@
       "filterable": 0
     },
     {
-      "key": "bfzyapi",
-      "name": "暴風资源",
+      "key": "wujinapi",
+      "name": "♾️┃无尽┃资源",
       "type": 1,
-      "api": "https://bfzyapi.com/api.php/provide/vod",
+      "api": "https://api.wujinapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "xinlangapi",
+      "name": "新浪资源",
+      "type": 1,
+      "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
@@ -208,15 +208,6 @@
       "filterable": 0
     },
     {
-      "key": "jzcbed",
-      "name": "[1447ms xn--6orr · dd",
-      "type": 1,
-      "api": "https://dd.jzcbed.xyz/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
       "key": "t117",
       "name": "影视 • 建安资源",
       "type": 1,
@@ -226,10 +217,10 @@
       "filterable": 0
     },
     {
-      "key": "ukuapi88",
-      "name": "优酷资源",
+      "key": "jzcbed",
+      "name": "[1447ms xn--6orr · dd",
       "type": 1,
-      "api": "https://api.ukuapi88.com/api.php/provide/vod",
+      "api": "https://dd.jzcbed.xyz/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
