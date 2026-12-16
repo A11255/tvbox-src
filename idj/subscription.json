@@ -4,7 +4,7 @@
   {
    "id": "com.a11255.ouonnki",
    "name": "OuonnkiTV 资源站",
-   "version": "1.0.0",
+   "version": "1.0.3",
    "type": "video",
    "adult": false,
    "description": "OuonnkiTV 常规池 MacCMS 采集源聚合：按源浏览、关键词聚合搜索、详情与直链 HLS 播放（源清单来自 github.com/A11255/tvbox-src）。",
