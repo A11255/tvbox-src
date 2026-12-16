@@ -37,10 +37,10 @@
       "filterable": 0
     },
     {
-      "key": "jingpinx",
-      "name": "精品资源",
+      "key": "ikunzyapi",
+      "name": "ikun资源",
       "type": 1,
-      "api": "https://www.jingpinx.com/api.php/provide/vod",
+      "api": "https://ikunzyapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
@@ -131,15 +131,6 @@
       "name": "聚合影视接口资源",
       "type": 1,
       "api": "https://cj.lziapi.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "lovedan",
-      "name": "艾旦资源",
-      "type": 1,
-      "api": "https://www.lovedan.net/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
