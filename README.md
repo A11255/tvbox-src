@@ -17,6 +17,7 @@ https://raw.githack.com/A11255/tvbox-src/main/tvbox.json
 https://raw.githubusercontent.com/A11255/tvbox-src/main/tvbox.json
 ```
 
+<!-- IDJ-BEGIN -->
 ## iDuanJu 插件（idj1）
 
 iDuanJu 客户端只认 idj1 单文件 JS 插件，不读 TVBox / 苹果CMS 订阅。本仓库同时提供配套插件订阅：
@@ -25,10 +26,13 @@ iDuanJu 客户端只认 idj1 单文件 JS 插件，不读 TVBox / 苹果CMS 订�
 https://cdn.jsdelivr.net/gh/A11255/tvbox-src@main/idj/subscription.json
 ```
 
-- 插件 id `com.a11255.ouonnki`，名称「OuonnkiTV 资源站」，类型 video，当前版本 v1.0.4。
-- 内容：常规池里的 MacCMS 采集源（排除直连 IP / 非标端口源，当前 24 个），支持按源浏览、关键词聚合搜索、详情与直链 HLS 播放。
-- 插件包为 `idj/ouonnki-tv.idjplugin`，随常规池刷新自动重建，版本号自动递增；`idj/subscription.json` 为订阅入口。
-- 权限：`permissions.http` 列出源站域名，`permissions.media` 列出允许播放的媒体域名（源站域名 + HLS/CDN 白名单）。客户端要求域名走 HTTPS 443，非标端口会被拒。
+- 插件 id `com.a11255.ouonnki`，名称「OuonnkiTV 资源站」，类型 `video`，当前版本 **v1.0.17**。
+- 插件包：`idj/ouonnki-tv.idjplugin`；订阅清单：`idj/subscription.json`（`manifest` 指向同目录包）。随常规池刷新自动重建、版本号自动递增，**每次插件更新同步改写本段**。
+- 首页 = TMDB 榜单：**12 个分组 / 49 个榜单**——推荐（热门推荐、正在热映、最受欢迎的电影、口碑最佳的电影、即将上映、今日播出、最受欢迎的剧集、口碑最佳的剧集）、电影、剧集、类型（科幻、喜剧、动作/冒险、爱情、动画、惊悚、悬疑、犯罪）、短剧（MacCMS 短剧分类）。条目 = TMDB 海报 + 中文类型 + 「★ 评分 · 年份」。
+- 播放：进详情时按片名从常规池 23 个 MacCMS 采集源顺序命中线路（优先源优先、命中即停、直链排前），返回公网 HTTPS 流；详情结果内存缓存 30 分钟。
+- 搜索：TMDB 多类型在前、采集源少量补漏；短剧分组直接取 MacCMS 源。
+- 权限：`http` 24 条（源站域名 + `api.tmdb.org`），`media` 130 条（源站域名 + 播放 CDN 域名族 + 封面域名 + `image.tmdb.org`）。
+<!-- IDJ-END -->
 
 ## 说明
 
