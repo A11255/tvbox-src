@@ -26,7 +26,7 @@ iDuanJu 客户端只认 idj1 单文件 JS 插件，不读 TVBox / 苹果CMS 订�
 https://cdn.jsdelivr.net/gh/A11255/tvbox-src@main/idj/subscription.json
 ```
 
-- 插件 id `com.a11255.ouonnki`，名称「OuonnkiTV 资源站」，类型 `video`，当前版本 **v1.0.20**。
+- 插件 id `com.a11255.ouonnki`，名称「OuonnkiTV 资源站」，类型 `video`，当前版本 **v1.0.21**。
 - 插件包：`idj/ouonnki-tv.idjplugin`；订阅清单：`idj/subscription.json`（`manifest` 指向同目录包）。随常规池刷新自动重建、版本号自动递增，**每次插件更新同步改写本段**。
 - 首页 = TMDB 榜单：**12 个分组 / 49 个榜单**——推荐（热门推荐、正在热映、最受欢迎的电影、口碑最佳的电影、即将上映、今日播出、最受欢迎的剧集、口碑最佳的剧集）、电影、剧集、类型（科幻、喜剧、动作/冒险、爱情、动画、惊悚、悬疑、犯罪）、短剧（MacCMS 短剧分类）。条目 = TMDB 海报 + 中文类型 + 「★ 评分 · 年份」。
 - 播放：进详情时按片名从常规池 23 个 MacCMS 采集源顺序命中线路（优先源优先、命中即停、直链排前），返回公网 HTTPS 流；详情结果内存缓存 30 分钟。
