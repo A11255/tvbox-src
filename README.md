@@ -26,7 +26,7 @@ iDuanJu 客户端只认 idj1 单文件 JS 插件，不读 TVBox / 苹果CMS 订�
 https://cdn.jsdelivr.net/gh/A11255/tvbox-src@main/idj/subscription.json
 ```
 
-- 插件 id `com.a11255.ouonnki`，名称「OuonnkiTV 资源站」，类型 `video`，当前版本 **v1.0.37**。
+- 插件 id `com.a11255.ouonnki`，名称「OuonnkiTV 资源站」，类型 `video`，当前版本 **v1.0.38**。
 - 插件包：`idj/ouonnki-tv.idjplugin`；订阅清单：`idj/subscription.json`（`manifest` 指向同目录包）。随常规池刷新自动重建、版本号自动递增，**每次插件更新同步改写本段**。
 - 首页 = TMDB 榜单：**12 个分组 / 49 个榜单**——推荐（热门推荐、正在热映、最受欢迎的电影、口碑最佳的电影、即将上映、今日播出、最受欢迎的剧集、口碑最佳的剧集）、电影、剧集、类型（科幻、喜剧、动作/冒险、爱情、动画、惊悚、悬疑、犯罪）、短剧（MacCMS 短剧分类）。条目 = TMDB 海报 + 中文类型 + 「★ 评分 · 年份」。
 - 播放：进详情时按片名从常规池 23 个 MacCMS 采集源顺序命中线路（优先源优先、命中即停、直链排前），只列可直链播放的线路（无直链的「网页」线路组直接丢弃，不再出现在 App 里）；线路名按「源名」或「源名 · 线路N」显示，不暴露 subyun/subm3u8 等原始线路代码。
@@ -35,7 +35,7 @@ https://cdn.jsdelivr.net/gh/A11255/tvbox-src@main/idj/subscription.json
 - 后台缓存：插件常驻内存 LRU+TTL 缓存，总量上限 **64MB**（单条 >1MB 不缓存，超限淘汰最久未用）——TMDB 响应（榜单/搜索 30 分钟、影片详情 6 小时）、采集源搜索（10 分钟/空 3 分钟）、采集源详情 30 分钟、线路解析结果与详情输出（有线路 30 分钟/无线路 5 分钟）、分类与搜索输出 10 分钟；二次打开同一部片 0 请求秒开。
 - 电脑侧控制台 `tools/source_lab.py`：手动调源优先级 / 设详情带几路源的线路 / 单源线路测试（搜索→详情→直链探活）与本地 HTTP 接口；改完重建插件生效（手机端运行时不探测，零额外耗电）。
 - 搜索：TMDB 多类型在前、采集源少量补漏；短剧分组直接取 MacCMS 源。
-- 权限：`http` 25 条（源站域名 + `api.tmdb.org`），`media` 145 条（源站域名 + 播放 CDN 域名族 + 封面域名 + `image.tmdb.org`）。
+- 权限：`http` 25 条（源站域名 + `api.tmdb.org`），`media` 150 条（源站域名 + 播放 CDN 域名族 + 封面域名 + `image.tmdb.org`）。
 <!-- IDJ-END -->
 
 ## 说明
