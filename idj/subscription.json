@@ -4,7 +4,7 @@
   {
    "id": "com.a11255.ouonnki",
    "name": "OuonnkiTV 资源站",
-   "version": "1.0.26",
+   "version": "1.0.28",
    "type": "video",
    "adult": false,
    "description": "OuonnkiTV 常规池：电影/剧集 TMDB 榜单（热门推荐、正在热映、最受欢迎、口碑最佳、即将上映、今日播出、剧集榜与类型分类）+ 短剧源榜；点击聚合 MacCMS 采集源线路播放，支持关键词搜索。",
