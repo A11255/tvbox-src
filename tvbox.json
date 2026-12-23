@@ -190,6 +190,24 @@
       "filterable": 0
     },
     {
+      "key": "zuida",
+      "name": "最大资源",
+      "type": 1,
+      "api": "https://zuida.xyz/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "xinlangapi",
+      "name": "[149ms 我的] 新浪资源",
+      "type": 1,
+      "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod/json",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
       "key": "t117",
       "name": "影视 • 建安资源",
       "type": 1,
@@ -212,6 +230,15 @@
       "name": "[1447ms xn--6orr · dd",
       "type": 1,
       "api": "https://dd.jzcbed.xyz/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "guangsuapi",
+      "name": "光速资源",
+      "type": 1,
+      "api": "https://api.guangsuapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
