@@ -10,15 +10,6 @@
       "filterable": 0
     },
     {
-      "key": "moduapi",
-      "name": "魔都动漫",
-      "type": 1,
-      "api": "https://caiji.moduapi.cc/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
       "key": "dyttzyapi",
       "name": "电影天堂",
       "type": 1,
@@ -109,15 +100,6 @@
       "filterable": 0
     },
     {
-      "key": "lovedan",
-      "name": "艾旦资源",
-      "type": 1,
-      "api": "https://www.lovedan.net/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
       "key": "jjzyapi",
       "name": "[1447ms xn--6orr · jjzyapi",
       "type": 1,
@@ -154,33 +136,6 @@
       "filterable": 0
     },
     {
-      "key": "ukuapi88",
-      "name": "优酷资源",
-      "type": 1,
-      "api": "https://api.ukuapi88.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "dzzyapi",
-      "name": "大众影视",
-      "type": 1,
-      "api": "https://cdn.dzzyapi.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "jszyapicj",
-      "name": "极速资源",
-      "type": 1,
-      "api": "https://jszyapicj.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
       "key": "zuida",
       "name": "最大资源",
       "type": 1,
@@ -199,46 +154,19 @@
       "filterable": 0
     },
     {
-      "key": "guangsuapi",
-      "name": "光速资源",
-      "type": 1,
-      "api": "https://api.guangsuapi.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "jyzyapi",
-      "name": "金鹰资源",
-      "type": 1,
-      "api": "https://jyzyapi.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "hhzyapi",
-      "name": "🦊火狐资源",
-      "type": 1,
-      "api": "https://hhzyapi.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "huyazy",
-      "name": "[1406ms xn--6orr",
-      "type": 1,
-      "api": "https://huyazy.net/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
       "key": "taiee",
       "name": "[1447ms xn--6orr · ww96",
       "type": 1,
       "api": "https://ww96.taiee.xyz/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "t117",
+      "name": "影视 • 建安资源",
+      "type": 1,
+      "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
