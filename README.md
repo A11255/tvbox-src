@@ -39,9 +39,24 @@ https://cdn.jsdelivr.net/gh/A11255/tvbox-src@main/idj/subscription.json
 - 权限：`http` 30 条（源站域名 + `api.tmdb.org`），`media` 163 条（源站域名 + 播放 CDN 域名族 + 封面域名 + `image.tmdb.org`）。
 <!-- IDJ-END -->
 
+## PY 版配置（影视仓 / FongMi / OK影视 等）
+
+`tvbox-py.json` = 常规池 30 个 MacCMS 站 + 184 个 Python spider 源（`type: 3`，`api` 指向 `zc1230/tvbox-py` 的 `.py` 文件，列表取自其 `tvbox.json`），共 214 个站点。
+
+```
+https://cdn.jsdelivr.net/gh/A11255/tvbox-src@main/tvbox-py.json
+https://raw.githack.com/A11255/tvbox-src/main/tvbox-py.json
+https://raw.githubusercontent.com/A11255/tvbox-src/main/tvbox-py.json
+```
+
+- 支持 Python spider 的客户端（影视仓 / FongMi / OK影视 等带 py 引擎的版本）可用全部 214 个站点；不带 py 引擎的 TVBox 会忽略 `type: 3` 的条目，前面的 MacCMS 站照常可用。
+- 这是附加配置（站点数 214，不受常规池 30 上限约束），只在手动重建时更新；常规池刷新仍以 `tvbox.json` 为准。
+- 来源：`https://github.com/zc1230/tvbox-py`（第三方聚合，py 源与内容不由本仓库维护；仅每类抽样验证可拉取）。
+- 生成：`python tools/build_tvbox_py.py`（拉 zc1230 列表 → 合并 `tvbox-site/tvbox.json` → `tvbox-site/tvbox-py.json`）。
+
 ## 说明
 
-- `tvbox.json` 为明文配置，`tvbox.b64.txt` 为同一份配置的 base64 版本，按客户端要求选用。
+- `tvbox.json` 为明文配置，`tvbox.b64.txt` 为同一份配置的 base64 版本，按客户端要求选用；`tvbox-py.json` 为附加的 PY 混合配置（见上，无 b64 版）。
 - 配置由本地脚本每轮实测生成：每条源连测 3 轮、至少 2 轮通过才入选；播放抽检全灭的源不剔除，只降权。
 - 仓库只放常规源。更新靠强制推送覆盖，不保留历史。
 - 第三方接口列表，不托管任何内容。接口可用性随时间变化，失效请提 issue。

@@ -235,28 +235,37 @@
       "filterable": 0
     },
     {
-      "key": "t117",
-      "name": "影视 • 建安资源",
+      "key": "apibdzy",
+      "name": "百度资源",
       "type": 1,
-      "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod",
+      "api": "https://api.apibdzy.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
     },
     {
-      "key": "jzcbed",
-      "name": "[1447ms xn--6orr · dd",
+      "key": "zitv",
+      "name": "[1042ms xn--6orr",
       "type": 1,
-      "api": "https://dd.jzcbed.xyz/api.php/provide/vod",
+      "api": "http://www.zitv.cc/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
     },
     {
-      "key": "taiee",
-      "name": "[1447ms xn--6orr · ww96",
+      "key": "t1080zyku",
+      "name": "❤优质资源",
       "type": 1,
-      "api": "https://ww96.taiee.xyz/api.php/provide/vod",
+      "api": "https://api.1080zyku.com/inc/api_mac10.php",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "yyzytv",
+      "name": "优质资源",
+      "type": 1,
+      "api": "https://api.yyzy-tv.vip/inc/apijson.php",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
